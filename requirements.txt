@@ -1,0 +1,14 @@
+# Core MediaPipe Tasks runtime and OpenCV bindings.
+# Note: mediapipe>=1.2.0 declares opencv-contrib-python as a dependency.
+mediapipe>=1.2.0
+opencv-contrib-python>=4.10.0
+
+# Numerical math and OS scroll automation
+numpy>=1.26.0
+pyautogui>=0.9.54
+
+# Optional global hotkeys while reading a PDF or browser window
+pynput>=1.7.7
+
+# Unit testing without a live webcam
+pytest>=8.0.0

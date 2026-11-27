@@ -1,0 +1,24 @@
+# Virtual environments
+.venv/
+venv/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# MediaPipe models
+models/*.task
+models/*.part
+
+# Runtime settings
+calibration.json
+settings.json
+
+# Logs and test cache
+logs/
+*.log
+.pytest_cache/
+
+# IDE files
+.idea/
+.vscode/
